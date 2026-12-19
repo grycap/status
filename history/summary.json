@@ -12,7 +12,7 @@
     "uptimeYear": "98.75%",
     "time": 540,
     "timeDay": 229,
-    "timeWeek": 254,
+    "timeWeek": 255,
     "timeMonth": 268,
     "timeYear": 480,
     "dailyMinutesDown": {
@@ -182,8 +182,8 @@
     "uptimeYear": "100.00%",
     "time": 127,
     "timeDay": 72,
-    "timeWeek": 114,
-    "timeMonth": 113,
+    "timeWeek": 100,
+    "timeMonth": 114,
     "timeYear": 121,
     "dailyMinutesDown": {}
   },
@@ -200,7 +200,7 @@
     "uptimeYear": "99.54%",
     "time": 727,
     "timeDay": 156,
-    "timeWeek": 139,
+    "timeWeek": 145,
     "timeMonth": 170,
     "timeYear": 606,
     "dailyMinutesDown": {
@@ -216,12 +216,12 @@
     "url": "https://run.oscar.grycap.net",
     "icon": "https://raw.githubusercontent.com/grycap/oscar-dashboard/refs/heads/main/src/assets/logos/favicon.ico",
     "slug": "oscar-cluster-run",
-    "status": "up",
-    "uptime": "97.90%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "97.93%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "97.90%",
+    "uptimeYear": "97.93%",
     "time": 211,
     "timeDay": 186,
     "timeWeek": 190,
@@ -229,7 +229,8 @@
     "timeYear": 211,
     "dailyMinutesDown": {
       "2026-11-05": 599,
-      "2026-11-04": 724
+      "2026-11-04": 724,
+      "2026-12-19": 0
     }
   },
   {
@@ -245,8 +246,8 @@
     "uptimeYear": "99.77%",
     "time": 915,
     "timeDay": 224,
-    "timeWeek": 548,
-    "timeMonth": 311,
+    "timeWeek": 593,
+    "timeMonth": 310,
     "timeYear": 757,
     "dailyMinutesDown": {
       "2026-02-23": 54,
@@ -269,8 +270,8 @@
     "uptimeYear": "98.72%",
     "time": 879,
     "timeDay": 225,
-    "timeWeek": 199,
-    "timeMonth": 203,
+    "timeWeek": 201,
+    "timeMonth": 204,
     "timeYear": 720,
     "dailyMinutesDown": {
       "2026-03-02": 486,
@@ -295,8 +296,8 @@
     "uptimeYear": "98.71%",
     "time": 812,
     "timeDay": 254,
-    "timeWeek": 374,
-    "timeMonth": 284,
+    "timeWeek": 397,
+    "timeMonth": 286,
     "timeYear": 812,
     "dailyMinutesDown": {
       "2026-02-11": 59,
@@ -321,8 +322,8 @@
     "uptimeYear": "99.72%",
     "time": 331,
     "timeDay": 196,
-    "timeWeek": 203,
-    "timeMonth": 226,
+    "timeWeek": 204,
+    "timeMonth": 227,
     "timeYear": 331,
     "dailyMinutesDown": {
       "2026-06-01": 172,
